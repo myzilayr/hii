@@ -1,0 +1,16 @@
+// Basic Information
+valentineName: "Belle"                    // Your Valentine's name
+pageTitle: "I have a question 💝" // Browser tab title
+
+// Floating Background Elements
+floatingEmojis: {
+    hearts: ['❤️', '💖', '💝', '💗', '💓'],  // Heart emojis in background
+    bears: ['🧸', '🐻']                       // Bear emojis in background
+}
+
+// Questions and Buttons
+questions: {
+    first:{
+        text: "Will you be my Valentine...?",      // Final question
+        yesBtn: "Yes!",                            // Yes button text
+        noBtn: "No"                                // No button text}
